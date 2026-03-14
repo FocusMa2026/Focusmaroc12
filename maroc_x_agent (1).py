@@ -28,7 +28,7 @@ X_ACCESS_TOKEN_SECRET= os.getenv("X_ACCESS_TOKEN_SECRET", "mPIe9gpavLAA5K9E1t4bE
 X_BEARER_TOKEN       = os.getenv("X_BEARER_TOKEN",        "AAAAAAAAAAAAAAAAAAAAAGkX8QEAAAAARJKwgWU4SmO5MnVDRsquVtCh%2B1M%3DdNFkm5PqPglYYXs1RcDBYPFs8bILQ3FbG1PD8yPzUjFY2fnzR4")
 
 # Clé API Anthropic (Claude)
-ANTHROPIC_API_KEY    = os.getenv("ANTHROPIC_API_KEY",     "sj-onboarding-api-key")
+ANTHROPIC_API_KEY    = os.getenv("ANTHROPIC_API_KEY",     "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")
 
 # Intervalle en heures
 POSTING_INTERVAL_HOURS = 1
